@@ -591,20 +591,6 @@ export const ProfilePage = ({ userId = "current-user" }: ProfilePageProps) => {
           </Box>
         </Fade>
       )}
-
-      <style jsx global>{`
-        @keyframes pulse {
-          0% {
-            opacity: 0.6;
-          }
-          50% {
-            opacity: 1;
-          }
-          100% {
-            opacity: 0.6;
-          }
-        }
-      `}</style>
     </>
   );
 };
